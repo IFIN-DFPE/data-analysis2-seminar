@@ -24,4 +24,5 @@ dependencies:
   - pip:
     - pyhf
     - zfit
+    - hepstats
     - atlasopenmagic
